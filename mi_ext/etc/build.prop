@@ -1,0 +1,7 @@
+ro.miui.google.csp=true
+ro.product.mod_device=pissarro_global
+ro.miui.build.region=global
+ro.mi.os.version.code=1
+ro.mi.os.version.name=OS1.0
+ro.mi.os.version.incremental=OS1.0.18.0.TKTMIXM
+ro.build.version.smr_baseversion=V816.0.17.0.TKTMIXM
